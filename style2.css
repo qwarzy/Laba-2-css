@@ -1,0 +1,73 @@
+a{text-decoration: none;}
+.header{
+    max-width: max-content;
+    max-height: max-content;
+    border: 1px solid black;
+    margin: 25px;
+}
+.links{
+    color: black;
+    font-size: 30px;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.links:hover{
+    color: aliceblue;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.kol a{
+    background: gray;
+    color: black;
+    padding: 10px;
+    display: block;
+}
+.kol a:hover{
+    background: wheat;
+}
+
+.kol_rel{
+    position: relative;
+}
+
+.kol_abs{
+    position: absolute;
+    width: 100%;
+    left: 105%;
+    opacity: 0;
+    top: 0;
+    border: 1px solid black;
+}
+
+.kol_rel:hover .kol_abs{
+    opacity: 1;
+}
+.kol_rel1{
+    position: relative;
+}
+
+.kol_abs1{
+    position: absolute;
+    width: 100%;
+    left: 100%;
+    opacity: 0;
+    top: 0;
+}
+
+.kol_rel1:hover .kol_abs1{
+    opacity: 1;
+}
+
+.text1{
+    text-align: center;
+    font-size: 21px;
+    margin-left: 5px;
+    border: 2px solid black;
+}

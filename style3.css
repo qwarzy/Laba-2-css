@@ -1,0 +1,33 @@
+a{text-decoration: none;}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 30px;
+}
+.hex{
+    border: 1px solid black;
+    text-align: center;
+    padding: 10px;
+}
+.side{
+    width: 150px;
+    margin: 20px;
+}
+.zd3 a{ 
+    background-color: grey;
+    color: black;
+    display: block;
+}
+.zd3 a:hover{
+    background-color: wheat;
+}
+
+.scrtit{
+    width: 100%;
+    display: none;
+}
+.ustal:hover .scrtit{
+    display: block;
+}
